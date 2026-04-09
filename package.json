@@ -1,0 +1,25 @@
+{
+  "name": "overtime-system",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-scripts": "5.0.1",
+    "@supabase/supabase-js": "^2.45.4",
+    "xlsx": "^0.18.5",
+    "recharts": "^2.13.0",
+    "date-fns": "^3.6.0",
+    "lucide-react": "^0.454.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  }
+}
